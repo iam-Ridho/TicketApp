@@ -1,4 +1,4 @@
-!!This is the Demo App!!
+!!This is Demo App!!
 
 **-TicketApp/KippuApp(Name App)-**
 This project using some Architecture :
